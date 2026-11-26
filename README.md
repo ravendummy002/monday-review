@@ -12,7 +12,7 @@ One line reviewing Monday: arrived uninvited, stayed too long, brought Tuesday a
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (162 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (159 characters, one line, deterministic).
 
 ---
 
